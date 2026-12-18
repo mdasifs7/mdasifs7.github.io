@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sk Mahammad Asif – Java Developer Portfolio</title>
+<meta name="claude:search" content="Neon green animated portfolio of Sk Mahammad Asif, a BCA student and Java developer from West Bengal. Shows rotating role text, animated counters, a scrolling tech marquee, skills, two Java JDBC MySQL projects, an education timeline, certifications and contact links. Dark hacker style with glowing effects.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#040906;--ink:#e8fff1;--muted:#8db39b;--g:#39ff7e;--g2:#00e5a0;--card:rgba(255,255,255,.035);--line:rgba(57,255,126,.18);
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#040906}}
+:root[data-theme="dark"]{--bg:#040906}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 "DM Sans",system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(500px circle at var(--mx,50%) var(--my,20%),rgba(57,255,126,.13),transparent 60%),linear-gradient(rgba(57,255,126,.045) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(57,255,126,.045) 1px,transparent 1px) 0 0/48px 48px}
+.blob{position:fixed;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.28;pointer-events:none}
+.b1{width:420px;height:420px;background:var(--g);top:-120px;left:-120px;animation:fl 16s ease-in-out infinite alternate}
+.b2{width:360px;height:360px;background:var(--g2);bottom:-100px;right:-100px;animation:fl 20s ease-in-out infinite alternate-reverse}
+@keyframes fl{to{transform:translate(120px,90px) scale(1.2)}}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.1}
+a{color:var(--g)}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(4,9,6,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(4,9,6,.9);z-index:-1}
+.bar{max-width:1080px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font:800 1.25rem Sora,sans-serif;color:var(--g);text-decoration:none;text-shadow:0 0 14px rgba(57,255,126,.7)}
+.links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.links a{color:var(--muted);text-decoration:none;font-weight:500;white-space:nowrap;position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--g);box-shadow:0 0 8px var(--g);transition:width .25s}
+.links a:hover{color:var(--g)}.links a:hover::after{width:100%}
+main{max-width:1080px;margin:auto;padding:0 20px}
+section{padding:90px 0 0}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:34px;display:flex;align-items:center;gap:16px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--g),transparent);box-shadow:0 0 8px var(--g)}
+.hero{min-height:calc(100vh - 80px);display:flex;flex-direction:column;justify-content:center;padding:60px 0 20px}
+.hi{color:var(--g);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(2.8rem,9vw,6.2rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 b{display:block;background:linear-gradient(100deg,var(--g),#b6ffd1,var(--g2),var(--g));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite;filter:drop-shadow(0 0 22px rgba(57,255,126,.45))}
+@keyframes sh{to{background-position:-250% 0}}
+.role{font:700 clamp(1.2rem,3vw,1.8rem) Sora,sans-serif;margin:22px 0 14px;min-height:1.6em}
+.caret{display:inline-block;width:3px;height:1em;background:var(--g);margin-left:4px;vertical-align:-2px;box-shadow:0 0 8px var(--g);animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{padding:13px 26px;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid var(--g);color:var(--g);transition:transform .2s,box-shadow .2s,background .2s}
+.btn.fill{background:var(--g);color:#032010;box-shadow:0 0 24px rgba(57,255,126,.5)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 30px rgba(57,255,126,.6)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:56px}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px 20px}
+.stat b{display:block;font:800 2rem Sora,sans-serif;color:var(--g);text-shadow:0 0 16px rgba(57,255,126,.55)}
+.stat span{color:var(--muted);font-size:.92rem}
+.marq{margin-top:70px;border-block:1px solid var(--line);overflow:hidden;padding:16px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:44px;width:max-content;animation:mq 28s linear infinite;font:700 1.2rem Sora,sans-serif;color:var(--muted)}
+.track span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g);margin-right:14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .25s,box-shadow .25s;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.card:hover{border-color:var(--g);box-shadow:0 0 30px rgba(57,255,126,.18)}
+.card h3{font-size:1.2rem;margin-bottom:12px}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:0;padding-left:20px;color:var(--muted)}.card li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:.93rem;color:var(--ink);transition:.2s}
+.tags li:hover{background:var(--g);color:#032010;box-shadow:0 0 14px var(--g);transform:translateY(-2px)}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.proj .card{padding:28px}.proj .tags{margin-top:18px}
+.proj .card::before{content:"";position:absolute;inset:-1px;border-radius:16px;padding:1.5px;background:conic-gradient(from var(--a,0deg),transparent 70%,var(--g));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 5s linear infinite;pointer-events:none}
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes rot{to{--a:360deg}}
+.tl{position:relative;margin-left:8px;padding-left:30px}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--line)}
+.tl::after{content:"";position:absolute;left:0;top:0;width:2px;height:var(--p,0%);background:var(--g);box-shadow:0 0 10px var(--g)}
+.tl article{position:relative;padding-bottom:30px}
+.tl article::before{content:"";position:absolute;left:-36px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--g);box-shadow:0 0 14px var(--g)}
+.tl h3{font-size:1.2rem}.tl p{margin:4px 0;color:var(--muted)}.tl .sc{color:var(--g);font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font:700 1.15rem Sora,sans-serif;transition:padding .25s,color .25s}
+.row span{color:var(--muted);font:400 .98rem "DM Sans",sans-serif;word-break:break-all;text-align:right}
+.row:hover{color:var(--g);padding-left:14px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+footer{max-width:1080px;margin:80px auto 0;padding:24px 20px 44px;color:var(--muted);border-top:1px solid var(--line);font-size:.92rem}
+@media (max-width:760px){.proj{grid-template-columns:1fr}.logo{display:none}.row span{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<nav><div class="bar">
+<a class="logo" href="#top">&lt;Asif/&gt;</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<main id="top">
+<header class="hero">
+<div class="hi">Hello, I’m</div>
+<h1>Sk Mahammad <b>Asif</b></h1>
+<div class="role"><span id="role"></span><span class="caret"></span></div>
+<p class="lead">BCA student from West Bengal who builds database-driven applications with Java, JDBC and MySQL, and loves turning everyday problems into clean working code.</p>
+<div class="btns"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="stats">
+<div class="stat"><b data-n="86.06" data-d="2">0</b><span>% in BCA (up to 6th sem)</span></div>
+<div class="stat"><b data-n="2">0</b><span>Java database projects</span></div>
+<div class="stat"><b data-n="5">0</b><span>Certifications</span></div>
+<div class="stat"><b data-n="3">0</b><span>Months AI tools internship</span></div>
+</div>
+<div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+</header>
+
+<section id="about" class="rv">
+<h2>About me</h2>
+<div class="grid">
+<div class="card"><h3>Who I am</h3><p>I am a motivated, detail-oriented Bachelor of Computer Applications student at Netaji Mahavidyalaya, Burdwan University. I am looking for a challenging role where I can apply my technical skills, keep growing and contribute to my team’s success.</p></div>
+<div class="card"><h3>How I work</h3><ul><li>Quick learner</li><li>Good team player</li><li>Adaptable</li><li>Strong problem solver</li></ul></div>
+<div class="card"><h3>Languages I speak</h3><ul class="tags"><li>English</li><li>Hindi</li><li>Bengali</li></ul></div>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Languages</h3><ul class="tags"><li>Java</li><li>C</li><li>C++ (basic)</li></ul></div>
+<div class="card"><h3>Web (basic)</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>JSP</li></ul></div>
+<div class="card"><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>Oracle</li><li>JDBC</li></ul></div>
+<div class="card"><h3>Tools</h3><ul class="tags"><li>IntelliJ IDEA</li><li>VS Code</li><li>CodeBlocks</li></ul></div>
+<div class="card"><h3>Concepts</h3><ul class="tags"><li>OOP</li><li>Data Structures</li><li>DBMS</li></ul></div>
+<div class="card"><h3>AI tools</h3><ul class="tags"><li>ChatGPT</li><li>Gemini</li><li>Claude</li><li>Figma AI</li><li>Canva AI</li></ul></div>
+</div>
+</section>
+
+<section id="projects" class="rv">
+<h2>Projects</h2>
+<div class="proj">
+<div class="card"><h3>Student Management System</h3><p>A web app to manage student records.</p><ul style="margin-top:14px"><li>Add, view, search, update and delete records (CRUD)</li><li>MySQL connection through JDBC and PreparedStatement</li><li>Exception handling and input validation</li></ul><ul class="tags"><li>Java</li><li>JSP</li><li>JDBC</li><li>HTML</li><li>MySQL</li></ul></div>
+<div class="card"><h3>Library Management System</h3><p>A console application for library records.</p><ul style="margin-top:14px"><li>Insert, view, search, update and delete books</li><li>Stores name, author, price and edition in MySQL</li></ul><ul class="tags"><li>Java</li><li>JDBC</li><li>MySQL</li></ul></div>
+</div>
+<p style="margin-top:20px;color:var(--muted)">More code on <a href="https://github.com/mdasifs7" target="_blank" rel="noopener">GitHub (mdasifs7)</a>.</p>
+</section>
+
+<section id="journey" class="rv">
+<h2>Journey</h2>
+<div class="tl" id="tl">
+<article><h3>BCA, Netaji Mahavidyalaya</h3><p>Burdwan University, 2023 – 2027</p><p class="sc">86.06% up to 6th semester</p></article>
+<article><h3>Class XII, Hazipur Union High School</h3><p>WBCHSE, 2023</p><p class="sc">88%</p></article>
+<article><h3>Class X, Hazipur Union High School</h3><p>WBBSE, 2021</p><p class="sc">84.14%</p></article>
+</div>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>Webel summer internship</h3><p>3 months with AI tools for design, content, presentations, video and audio: ChatGPT, Gemini, Claude, Figma AI, Gamma AI, QuillBot, Lumen5, Canva AI and Suno AI.</p></div>
+<div class="card"><h3>Certifications</h3><ul><li>Java Programming – HackerRank</li><li>MySQL – HackerRank</li><li>C Programming – Simplilearn</li><li>OOP in Java – Simplilearn</li><li>AI Tools – Webel</li></ul></div>
+<div class="card"><h3>Achievements</h3><ul><li>1st place in a Java surprise test held by the HOD</li><li>Active member of the college coding club</li><li>Built an InstaSaver Telegram bot with AI-assisted coding in a college vibe coding competition</li></ul></div>
+</div>
+</section>
+
+<section id="contact" class="rv">
+<h2>Contact</h2>
+<div class="card" style="padding:10px 24px">
+<a class="row" href="mailto:smdasifs7@gmail.com">Email <span>smdasifs7@gmail.com</span></a>
+<a class="row" href="https://github.com/mdasifs7" target="_blank" rel="noopener">GitHub <span>github.com/mdasifs7</span></a>
+<a class="row" href="https://www.linkedin.com/in/sk-mahammad-asif-487522350" target="_blank" rel="noopener" style="border-bottom:0">LinkedIn <span>Sk Mahammad Asif</span></a>
+</div>
+<p style="color:var(--muted);margin-top:16px">Based in Hazipur, Hooghly, West Bengal, India.</p>
+</section>
+</main>
+<footer>© Sk Mahammad Asif</footer>
+
+<script>
+(function(){
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var tech=["Java","JDBC","MySQL","JSP","Oracle","HTML","CSS","JavaScript","C","C++","OOP","DBMS","IntelliJ IDEA","VS Code"];
+var t=document.getElementById("track");
+t.innerHTML=tech.concat(tech).map(function(x){return "<span>"+x+"</span>"}).join("");
+
+document.addEventListener("pointermove",function(e){document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")});
+
+var roles=["Java Developer","Database Builder","AI Tools Explorer","Quick Learner"],el=document.getElementById("role"),ri=0,ci=0,del=false;
+function type(){
+  var w=roles[ri];
+  if(rm){el.textContent=w;return}
+  ci+=del?-1:1;el.textContent=w.slice(0,ci);
+  var d=del?40:85;
+  if(!del&&ci===w.length){del=true;d=1400}
+  else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}
+  setTimeout(type,d);
+}
+type();
+
+function count(n){
+  var end=parseFloat(n.dataset.n),dec=parseInt(n.dataset.d||0,10);
+  if(rm){n.textContent=end.toFixed(dec);return}
+  var s=null;
+  function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1600,1),e=1-Math.pow(1-p,3);n.textContent=(end*e).toFixed(dec);if(p<1)requestAnimationFrame(f)}
+  requestAnimationFrame(f);
+}
+document.querySelectorAll("[data-n]").forEach(count);
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
+
+var tl=document.getElementById("tl");
+function prog(){var r=tl.getBoundingClientRect(),h=innerHeight,p=(h*.7-r.top)/r.height;tl.style.setProperty("--p",Math.max(0,Math.min(1,p))*100+"%")}
+addEventListener("scroll",prog,{passive:true});prog();
+
+if(!rm&&matchMedia("(hover:hover)").matches){
+  document.querySelectorAll(".card").forEach(function(c){
+    c.addEventListener("pointermove",function(e){var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.setProperty("--ry",(x*6)+"deg");c.style.setProperty("--rx",(-y*6)+"deg")});
+    c.addEventListener("pointerleave",function(){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")});
+  });
+}
+})();
+</script>
+</body>
+</html>
